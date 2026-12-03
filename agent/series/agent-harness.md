@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Agent Harness · 平台改造实录"
-description: "深入解析 Agent 生产过程中的核心 Harness 工程。计划 8 篇，第 1–4 篇已发布。和「从 0 到 1」入门手记分开。"
+description: "深入解析 Agent 生产过程中的核心 Harness 工程。计划 8 篇，第 1–6 篇已发布。和「从 0 到 1」入门手记分开。"
 permalink: /agent/series/agent-harness/
 keywords:
   - Agent Harness
@@ -28,15 +28,15 @@ keywords:
     </p>
 
     <h2>系列文章</h2>
-    <p class="series-status">连载中 · 第 1–4 篇已发布，计划共 8 篇。</p>
+    <p class="series-status">连载中 · 第 1–6 篇已发布，计划共 8 篇。</p>
 
     <ol class="series-outline">
       <li><a href="{{ '/agent/agent-harness-part1/' | relative_url }}">能力供给：900 个技能怎么进一个 Agent</a></li>
       <li><a href="{{ '/agent/agent-harness-part2/' | relative_url }}">状态与账本：两场分离，把能跑的 Agent 拆成能运维的平台</a></li>
       <li><a href="{{ '/agent/agent-harness-part3/' | relative_url }}">行动协议：未配对的 tool_call 与参数截断</a></li>
       <li><a href="{{ '/agent/agent-harness-part4/' | relative_url }}">执行环境：一台用户一台虚拟机</a></li>
-      <li>监督交互：把向用户提问做成一等协议（待发布）</li>
-      <li>上下文纵深：给 Agent 装记忆的三次返工（待发布）</li>
+      <li><a href="{{ '/agent/agent-harness-part5/' | relative_url }}">监督交互：把向用户提问做成一等协议</a></li>
+      <li><a href="{{ '/agent/agent-harness-part6/' | relative_url }}">上下文纵深：给 Agent 装记忆的三次返工</a></li>
       <li>运行时自身：被冻结的事件循环，和会误杀的巡检（待发布）</li>
       <li>收官：还没解决的问题，与生产型 Harness 检查清单（待发布）</li>
     </ol>
