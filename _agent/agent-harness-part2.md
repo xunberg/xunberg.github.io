@@ -26,8 +26,8 @@ permalink: /agent/agent-harness-part2/
 > - **04**：[执行环境——沙箱的粒度、归属与休眠]({{ '/agent/agent-harness-part4/' | relative_url }})。
 > - **05**：[监督交互——把向用户提问做成一等协议]({{ '/agent/agent-harness-part5/' | relative_url }})。
 > - **06**：[上下文纵深——给 Agent 装记忆的三次返工]({{ '/agent/agent-harness-part6/' | relative_url }})。
-> - **07**（待发布）：运行时自身——性能与判活。共享线程上的阻塞会停住全部轮次，判活不能只信一把会过期的 key。
-> - **08**（待发布）：收官——还没解决的问题，与生产型 Harness 检查清单。
+> - **07**：[运行时自身——性能与判活。共享线程上的阻塞会停住全部轮次，判活不能只信一把会过期的 key]({{ '/agent/agent-harness-part7/' | relative_url }})。
+> - **08**：[收官——还没解决的问题，与生产型 Harness 检查清单]({{ '/agent/agent-harness-part8/' | relative_url }})。
 >
 > 计划共 8 篇。目录见 [Agent Harness]({{ '/agent/series/agent-harness/' | relative_url }})。
 
